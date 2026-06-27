@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riot Games 전적 검색 - Sample</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo">Sample</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">홈</a></li>
+                    <li><a href="animal-test.html">동물상 테스트</a></li>
+                    <li><a href="riot-search.html" class="active">Riot Games 전적 검색</a></li>
+                    <li><a href="about.html">정보</a></li>
+                    <li><a href="privacy.html">개인정보처리방침</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" class="theme-toggle">🌙</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="card">
+                <h1>Riot Games 전적 검색</h1>
+                <p>라이엇 API를 이용해 소환사 정보를 검색합니다. (기능 개발 중)</p>
+                <div style="display: flex; gap: 1rem; margin-bottom: 1rem;">
+                    <input type="text" id="summonerName" class="form-control" placeholder="소환사명을 입력하세요">
+                    <button onclick="search()" class="btn">검색</button>
+                </div>
+                <div id="result" class="card" style="display: none; text-align: left;"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Sample. All rights reserved.</p>
+            <p>
+                <a href="about.html">정보</a> | 
+                <a href="privacy.html">개인정보처리방침</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="dark-mode.js" defer></script>
+    <script src="riot-search.js"></script>
+</body>
+</html>
